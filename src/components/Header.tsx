@@ -4,12 +4,12 @@ import { Heart, Menu, X, User, Home, Building2, KeyRound, Tag, HardHat, Info, Ph
 import { pages, path } from '../data'
 import { useMe, useDB, save } from '../store'
 
-const nav: [string, string, LucideIcon][] = [['Home','Home',Home],['Buy','Buy Property',Building2],
+const nav: [string, string, LucideIcon][] = [['Home', 'Home', Home], ['Buy', 'Buy Property', Building2],
 // ['Rent','Rent Property',KeyRound],
-['Sell','Sell Property',Tag],['Projects','Ongoing Projects',HardHat],['About','About Reveal Realty',Info],['Careers','Careers',Briefcase],['Contact','Contact Us',Phone]]
-export const groups: [string, string[]][] = [['Discover', ['Property Showcase','Buy Property','Rent Property','Residential Properties','Commercial Properties','Luxury Properties','Property Locations','Ongoing Projects','Upcoming Projects','Completed Projects']],
-  ['Company', ['About Reveal Realty','Our Story','Vision, Mission and Values','Why Choose Reveal Realty','Our Team','Our Clients','Developer and Builder Partnerships','Client Showcase','Success Stories','Customer Testimonials','Careers']],
-  ['Services', ['Our Services','Residential Services','Commercial Services','Retail Property Services','Land and Property Advisory','Marketing and Consulting','NRI Property Services','Property Investment Advisory','Property Valuation','Property Management Assistance','Sell Property']]]
+['Sell', 'Sell Property', Tag], ['Projects', 'Ongoing Projects', HardHat], ['About', 'About Reveal Realty', Info], ['Careers', 'Careers', Briefcase], ['Contact', 'Contact Us', Phone]]
+export const groups: [string, string[]][] = [['Discover', ['Property Showcase', 'Buy Property', 'Rent Property', 'Residential Properties', 'Commercial Properties', 'Luxury Properties', 'Property Locations', 'Ongoing Projects', 'Upcoming Projects', 'Completed Projects']],
+['Company', ['About Reveal Realty', 'Our Story', 'Vision, Mission and Values', 'Why Choose Reveal Realty', 'Our Team', 'Our Clients', 'Developer and Builder Partnerships', 'Client Showcase', 'Success Stories', 'Customer Testimonials', 'Careers']],
+['Services', ['Our Services', 'Residential Services', 'Commercial Services', 'Retail Property Services', 'Land and Property Advisory', 'Marketing and Consulting', 'NRI Property Services', 'Property Investment Advisory', 'Property Valuation', 'Property Management Assistance', 'Sell Property']]]
 groups.push(['Media & support', pages.slice(1).filter(p => !groups.some(g => g[1].includes(p)))])
 
 export default function Header() {
